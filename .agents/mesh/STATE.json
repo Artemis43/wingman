@@ -1,0 +1,27 @@
+{
+  "system": "Wingman",
+  "version": "1.0.0",
+  "last_updated": "2026-08-15T17:55:11Z",
+  "active_milestone": "Phase 1: Foundation & Token Optimization",
+  "token_optimization": {
+    "rtk_enabled": true,
+    "caveman_protocol": "full",
+    "prompt_cache_anchoring": true
+  },
+  "agents": {
+    "antigravity": {
+      "surface": "IDE_GUI",
+      "status": "ACTIVE"
+    },
+    "claude_code": {
+      "surface": "TERMINAL_CLI",
+      "status": "READY"
+    }
+  },
+  "task_counts": {
+    "total": 4,
+    "done": 4,
+    "claimed": 0,
+    "ready": 0
+  }
+}

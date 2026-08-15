@@ -1,0 +1,16 @@
+﻿# Wingman requirements.txt
+# This project has ZERO external Python dependencies.
+# All standard-library-only modules used:
+#
+#   json, os, re, sys, time           -- core
+#   subprocess                        -- process execution
+#   urllib.request, urllib.error      -- HTTP (MCP server Gemini calls)
+#   msvcrt (Windows) / fcntl (Unix)  -- file locking (in wingman_core.py)
+#   argparse                          -- CLI argument parsing
+#
+# For development/testing:
+# pytest>=7.0
+
+# To run tests:
+#   pip install pytest
+#   pytest tests/
